@@ -1,0 +1,105 @@
+* {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-transform: capitalize;
+    box-sizing: border-box;
+}
+body {
+ background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+  min-height: 100vh; 
+}
+
+
+.table-card {
+    margin: 20px 0;
+    border: 1px solid white;
+    border-radius: 20px;
+    background: rgba(0, 189, 218, 0.04);
+    padding: 32px;
+    -webkit-backdrop-filter: blur(10px);
+    transition: 
+    transform 0.3s;
+    box-shadow: 0.3s;
+    margin-top: 50px;
+    text-transform: capitalize;
+}
+.table-card:hover {
+    transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(99, 241, 165, 0.2);
+}
+.table-card h2 {
+font-size: 1.25rem;
+font-weight: 700;
+color: bisque;
+margin-bottom: 6px;
+}
+.table-card p.desc {
+    color: antiquewhite;
+    font-size: 0.82rem;
+    margin-bottom: 22px;
+}
+.table-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+} 
+/* table-1 product inventor. */
+.t2 {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.t2 thead tr {
+    background-color: linear-gradient(90deg, #6366f1, #8b5cf6);
+}
+.t2 thead th {
+    color: aquamarine;
+    text-align: center;
+}
+
+.t2 tbody tr:nth-child(odd){
+ background: rgba(67, 245, 108, 0.08);
+}
+
+.t2 tbody tr:nth-child(even) {
+     background: rgba(75, 166, 240, 0.03);
+}
+
+.t2 tbody tr:hover {
+    background: rgba(99, 102, 241, 0.22);
+    transition: 0.2s;
+}
+.t2 tbody td {
+    padding: 12px 16px;
+    color: #cbd5e1;
+    font-size: 0.84rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.t2 .badge-green {
+  background: #059669;
+  color: #d1fae5;
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.t2 .badge-red {
+   background: #dc2626;
+  color: #fee2e2;
+  font-size: 0.72rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.t2 .badge-yellow {
+    background: #dccd26;
+  color: #fee2e2;
+  font-size: 0.72rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+
