@@ -1,0 +1,67 @@
+ .t4 {
+     width: 100%;
+     border-collapse: collapse;
+ }
+
+ .t4 thead tr {
+     border-bottom: 2px solid #38bdf8;
+ }
+
+ .t4 thead th {
+     color: #38bdf8;
+     padding: 12px 14px;
+     font-size: .82rem;
+     font-weight: 700;
+     letter-spacing: .06em;
+     text-transform: uppercase;
+ }
+
+ .t4 tbody tr {
+     border-bottom: 1px solid rgba(255, 255, 255, .06);
+ }
+
+ .t4 tbody tr:hover {
+     background: rgba(255, 255, 255, .04);
+ }
+
+ .t4 tbody td {
+     padding: 13px 14px;
+     color: #cbd5e1;
+     font-size: .84rem;
+ }
+
+ .t4 .airline {
+     display: flex;
+     align-items: center;
+     gap: 8px;
+ }
+
+ .t4 .airline-dot {
+     width: 10px;
+     height: 10px;
+     border-radius: 50%;
+     flex-shrink: 0;
+ }
+
+ .status-ontime {
+     color: #34d399;
+     font-weight: 600;
+     font-size: .78rem;
+ }
+
+ .status-delayed {
+     color: #fb923c;
+     font-weight: 600;
+     font-size: .78rem;
+ }
+
+ .status-cancel {
+     color: #f87171;
+     font-weight: 600;
+     font-size: .78rem;
+ }
+
+ .route-arrow {
+     color: #6366f1;
+     margin: 0 6px;
+ }
