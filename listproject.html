@@ -1,0 +1,221 @@
+<!-- order list type -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order list</title>
+    <style>
+        .section-wrap {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 16px 16px 60px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .card {
+            background: rgba(199, 7, 7, 0.884);
+            border: 1px solid rgba(6, 229, 84, 0.09);
+            border-radius: 22px;
+            padding: 36px 36px 40px;
+            backdrop-filter: blur(12px);
+            transition: transform .35s, box-shadow .35s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 22px;
+            background: linear-gradient(135deg, rgba(0, 147, 135, 0.724) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 24px 64px rgba(99, 102, 241, .18);
+        }
+
+        .card-head {
+            margin-bottom: 22px;
+        }
+
+        .card-num {
+            font-size: .68rem;
+            font-weight: 800;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            padding: 4px 14px;
+            border-radius: 999px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .card-title {
+            font-size: 1.22rem;
+            font-weight: 800;
+            color: #f1f5f9;
+            margin-bottom: 5px;
+        }
+
+        .card-desc {
+            font-size: .82rem;
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+        }
+
+        @media(max-width:720px) {
+
+            .two-col,
+            .three-col {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .list-box {
+            background: rgba(0, 0, 0, .25);
+            border: 1px solid rgb(25, 247, 0);
+            border-radius: 14px;
+            padding: 22px;
+        }
+
+        .list-box h4 {
+            font-size: .78rem;
+            font-weight: 700;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        /* order list  */
+
+        .ol-decimal {
+            list-style: decimal;
+            padding-left: 22px;
+        }
+
+        .ol-alpha {
+            list-style: lower-alpha;
+            padding-left: 22px;
+        }
+
+        .ol-roman {
+            list-style: upper-roman;
+            padding-left: 26px;
+        }
+
+        .ol-greek {
+            list-style: lower-greek;
+            padding-left: 22px;
+        }
+
+        .ol-decimal li,
+        .ol-alpha li,
+        .ol-roman li,
+        .ol-greek li {
+            padding: 7px 0;
+            font-size: .875rem;
+            color: #000000;
+            border-bottom: 1px solid rgba(255, 0, 0, 0.989);
+            line-height: 1.5;
+        }
+
+        .ol-decimal li:last-child,
+        .ol-roman li:last-child,
+        .ol-alpha li:last-child,
+        .ol-greek li:last-child {
+            border-bottom: none;
+        }
+
+        .ol-decimal li::marker {
+            color: #818cf8;
+            font-weight: 700;
+        }
+
+        .ol-alpha li::marker {
+            color: #34d399;
+            font-weight: 700;
+        }
+
+        .ol-roman li::marker {
+            color: #f472b6;
+            font-weight: 700;
+        }
+
+        .ol-greek li::marker {
+            color: #fbbf24;
+            font-weight: 700;
+        }
+    </style>
+</head>
+
+<body>
+    <section id="li" class="card">
+        <div class="card-head">
+            <span class="card-num" style="background:rgba(99,102,241,.2);color:#a5b4fc">list 1 order list</span>
+            <div class="card-title">🔢 All Ordered List Types — Exam Curriculum</div>
+            <div class="card-des">Showcasing all four <code>list-style-type</code> variants for ordered lists: decimal,
+                alpha, Roman numeral, and Greek. Use-case: academic syllabus, legal documents, step guides.</div>
+        </div>
+        <div class="two-col">
+            <div class="list-box">
+                <h4 style="color:#818cf8">decimal science capter</h4>
+                <ol class="ol-decimal">
+                    <li>Introduction to Physics &amp; Measurement</li>
+                    <li>Laws of Motion &amp; Gravitation</li>
+                    <li>Work, Energy and Power</li>
+                    <li>Thermodynamics &amp; Heat Transfer</li>
+                    <li>Electrostatics &amp; Current Electricity</li>
+                    <li>Optics — Light and Lenses</li>
+                </ol>
+            </div>
+            <div class="list-box">
+                <h4 style="color:#34d399">② Lower Alpha — Essay Outline</h4>
+                <ol class="ol-alpha">
+                    <li>Introduction and Thesis Statement</li>
+                    <li>Historical Background &amp; Context</li>
+                    <li>Main Argument — Economic Impact</li>
+                    <li>Counter-argument Analysis</li>
+                    <li>Case Studies and Evidence</li>
+                    <li>Conclusion and Recommendations</li>
+                </ol>
+            </div>
+            <div class="list-box">
+                <h4 style="color:#f472b6">③ Upper Roman — Legal Clauses</h4>
+                <ol class="ol-roman">
+                    <li>Parties and Definitions</li>
+                    <li>Scope of Services &amp; Obligations</li>
+                    <li>Payment Terms and Schedule</li>
+                    <li>Intellectual Property Rights</li>
+                    <li>Confidentiality &amp; Non-Disclosure</li>
+                    <li>Termination and Dispute Resolution</li>
+                </ol>
+            </div>
+            <div class="list-box">
+                <h4 style="color:#fbbf24">④ Lower Greek — Math Theorems</h4>
+                <ol class="ol-greek">
+                    <li>Pythagorean Theorem (α)</li>
+                    <li>Euclidean Algorithm (β)</li>
+                    <li>Fermat's Last Theorem (γ)</li>
+                    <li>Goldbach's Conjecture (δ)</li>
+                    <li>Riemann Hypothesis (ε)</li>
+                    <li>Prime Number Theorem (ζ)</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
