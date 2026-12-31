@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="E-commerce.css">
+</head>
+
+<body class="theme-light">
+    <!-- them-toggle -->
+    <button class="theme-toggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+    <!-- nav -->
+    <nav class="navbar">
+        <ul class="navbar__list">
+            <li class="navbar__item navbar__item--active">
+                <a href="#" class="navbar__link">Home</a>
+            </li>
+            <li class="navbar__item">
+                <a href="#" class="navbar__link">Products</a>
+            </li>
+            <li class="navbar__item">
+                <a href="#" class="navbar__link">Contact</a>
+             </li>
+        </ul>
+    </nav>
+    <!-- alert -->
+     <div class="alert alert-success">Welcome to our store!</div>
+
+     <!-- product grid -->
+      <div class="grid">
+        <!-- product card 1 -->
+         <div class="card">
+            <div class="badge badge--new">New</div>
+            <img src="bugatti-divo-new-5120x5120-14491.jpeg" alt="product" class="card__img"/>
+            <div class="card__body">
+                <h3 class="card__title">Laptop</h3>
+                <p class="card__price">899.99</p>
+                <button class="primary-btn">add to cart</button>
+            </div>
+         </div>
+
+          <!-- product card 2 -->
+         <div class="card">
+            <div class="badge badge--sale">Sale</div>
+            <img src="vecteezy_car-icon-logo-design-for-automotive-branding-and-business_55428713.jpg" alt="product" class="card__image"/>
+            <div class="card__body">
+                <h3 class="card__title">Smartphone</h3>
+                <p class="card__price">599.99</p>
+                <button class="primary-btn">add to cart</button>
+            </div>
+         </div>
+
+         <!-- product card 3 -->
+         <div class="card">
+            <img src="bugatti-divo-hypercars-sports-cars-4096x2304-5561.jpg" alt="product" class="card__image"/>
+            <div class="card__body">
+                <h3 class="card__title">headphone</h3>
+                <p class="card__price">499.99</p>
+                <button class="primary-btn">add to cart</button>
+            </div>
+         </div>
+      </div>
+      <script src="e-commerce.js"></script>
+</body>
+</html>

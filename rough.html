@@ -903,3 +903,126 @@
     </table>
   </div>
 </section>
+
+<!-- ═══════════════════════════════════════════
+         LIST 1 — ORDERED LIST TYPES
+    ═══════════════════════════════════════════ -->
+<section id="l1" class="card">
+  <div class="card-head">
+    <span class="card-num" style="background:rgba(99,102,241,.2);color:#a5b4fc">List 01 · Ordered Lists</span>
+    <div class="card-title">🔢 All Ordered List Types — Exam Curriculum</div>
+    <div class="card-desc">Showcasing all four <code>list-style-type</code> variants for ordered lists: decimal, alpha,
+      Roman numeral, and Greek. Use-case: academic syllabus, legal documents, step guides.</div>
+  </div>
+  <div class="two-col">
+    <div class="list-box">
+      <h4 style="color:#818cf8">① Decimal — Science Chapters</h4>
+      <ol class="ol-decimal">
+        <li>Introduction to Physics &amp; Measurement</li>
+        <li>Laws of Motion &amp; Gravitation</li>
+        <li>Work, Energy and Power</li>
+        <li>Thermodynamics &amp; Heat Transfer</li>
+        <li>Electrostatics &amp; Current Electricity</li>
+        <li>Optics — Light and Lenses</li>
+      </ol>
+    </div>
+    <div class="list-box">
+      <h4 style="color:#34d399">② Lower Alpha — Essay Outline</h4>
+      <ol class="ol-alpha">
+        <li>Introduction and Thesis Statement</li>
+        <li>Historical Background &amp; Context</li>
+        <li>Main Argument — Economic Impact</li>
+        <li>Counter-argument Analysis</li>
+        <li>Case Studies and Evidence</li>
+        <li>Conclusion and Recommendations</li>
+      </ol>
+    </div>
+    <div class="list-box">
+      <h4 style="color:#f472b6">③ Upper Roman — Legal Clauses</h4>
+      <ol class="ol-roman">
+        <li>Parties and Definitions</li>
+        <li>Scope of Services &amp; Obligations</li>
+        <li>Payment Terms and Schedule</li>
+        <li>Intellectual Property Rights</li>
+        <li>Confidentiality &amp; Non-Disclosure</li>
+        <li>Termination and Dispute Resolution</li>
+      </ol>
+    </div>
+    <div class="list-box">
+      <h4 style="color:#fbbf24">④ Lower Greek — Math Theorems</h4>
+      <ol class="ol-greek">
+        <li>Pythagorean Theorem (α)</li>
+        <li>Euclidean Algorithm (β)</li>
+        <li>Fermat's Last Theorem (γ)</li>
+        <li>Goldbach's Conjecture (δ)</li>
+        <li>Riemann Hypothesis (ε)</li>
+        <li>Prime Number Theorem (ζ)</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Demo</title>
+    <link rel="stylesheet" href="rough2.css" />
+  </head>
+  <body class="theme-light">
+    <!-- Theme Toggle-->
+    <button class="theme-toggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+    <!-- Navigation-->
+    <nav class="navbar">
+      <ul class="navbar__list">
+        <li class="navbar__item navbar__item--active">
+          <a href="#" class="navbar__link">Home</a>
+        </li>
+        <li class="navbar__item">
+          <a href="#" class="navbar__link">Products</a>
+        </li>
+        <li class="navbar__item">
+          <a href="#" class="navbar__link">Contact</a>
+        </li>
+      </ul>
+    </nav>
+    <!-- Alert-->
+    <div class="alert alert-success">Welcome to our store!</div>
+
+    <!-- Product Grid-->
+    <div class="grid">
+      <!-- Product Card 1-->
+      <div class="card">
+        <div class="badge badge--new">New</div>
+        <img src="banner1.jpg" alt="Product" class="card__img" />
+        <div class="card__body">
+          <h3 class="card__title">Laptop</h3>
+          <p class="card__price">$899.99</p>
+          <button class="primary-btn">Add to Cart</button>
+        </div>
+      </div>
+      <!-- Product Card 2-->
+      <div class="card">
+        <div class="badge badge--sale">Sale</div>
+        <img src="banner4.jpg" alt="Product" class="card__img" />
+        <div class="card__body">
+          <h3 class="card__title">Smartphone</h3>
+          <p class="card__price">$599.99</p>
+          <button class="primary-btn">Add to Cart</button>
+        </div>
+      </div>
+      <!-- Product Card 3-->
+      <div class="card">
+        <img src="banner5.jpg" alt="Product" class="card__img" />
+        <div class="card__body">
+          <h3 class="card__title">Headphones</h3>
+          <p class="card__price">$149.99</p>
+          <button class="primary-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <script src="rough.js"></script>
+  </body>
+</html>
